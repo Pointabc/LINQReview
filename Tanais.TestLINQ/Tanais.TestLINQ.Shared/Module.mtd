@@ -33,12 +33,24 @@
       "MinVersion": ""
     }
   ],
+  "ExplorerTreeOrder": [
+    {
+      "ItemId": "3353fb09-e071-4bad-aa00-736a972fa739"
+    }
+  ],
   "Importance": "Medium",
   "InterfaceAssemblyName": "Sungero.Domain.Interfaces",
   "InterfaceNamespace": "Tanais.TestLINQ",
   "IsolatedAssemblyName": "Tanais.TestLINQ.Isolated",
   "IsolatedNamespace": "Tanais.TestLINQ.Isolated",
   "IsVisible": false,
+  "Libraries": [
+    {
+      "NameGuid": "118ea37e-2e91-4c35-8ce0-dafde0694d20",
+      "Name": "Extensions",
+      "Scope": "Both"
+    }
+  ],
   "PublicStructures": [],
   "ResourceInterfaceAssemblyName": "Sungero.Domain.Interfaces",
   "ResourceInterfaceNamespace": "Tanais.TestLINQ",
