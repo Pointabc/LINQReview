@@ -1,0 +1,60 @@
+{
+  "$type": "Sungero.Metadata.SolutionMetadata, Sungero.Metadata",
+  "NameGuid": "374e9915-0462-4db3-b96d-3d5845de0401",
+  "Name": "LINQSolution",
+  "AsyncHandlers": [],
+  "ClientAssemblyName": "Tanais.LINQSolution.Client",
+  "ClientBaseAssemblyName": "Tanais.LINQSolution.ClientBase",
+  "ClientBaseNamespace": "Tanais.LINQSolution.ClientBase",
+  "ClientNamespace": "Tanais.LINQSolution.Client",
+  "Code": "LINQSol",
+  "CompanyCode": "Tanais",
+  "Cover": {
+    "NameGuid": "4893a81d-da26-4768-a029-ec9284d40d65",
+    "Actions": [],
+    "Background": null,
+    "Footer": {
+      "NameGuid": "5f886418-85cc-44e3-af01-7331e3052a56",
+      "BackgroundPosition": "Stretch"
+    },
+    "Groups": [],
+    "Header": {
+      "NameGuid": "88191401-152f-4d26-b557-93d3a2caef44",
+      "BackgroundPosition": "Stretch"
+    },
+    "RemoteControls": [],
+    "Tabs": []
+  },
+  "DesktopViews": [],
+  "Importance": "Medium",
+  "InterfaceAssemblyName": "Sungero.Domain.Interfaces",
+  "InterfaceNamespace": "Tanais.LINQSolution",
+  "IsolatedAssemblyName": "Tanais.LINQSolution.Isolated",
+  "IsolatedNamespace": "Tanais.LINQSolution.Isolated",
+  "IsVisible": false,
+  "OrderedSpecialFolders": [],
+  "PublicStructures": [],
+  "ResourceInterfaceAssemblyName": "Sungero.Domain.Interfaces",
+  "ResourceInterfaceNamespace": "Tanais.LINQSolution",
+  "ServerAssemblyName": "Tanais.LINQSolution.Server",
+  "ServerNamespace": "Tanais.LINQSolution.Server",
+  "SharedAssemblyName": "Tanais.LINQSolution.Shared",
+  "SharedNamespace": "Tanais.LINQSolution.Shared",
+  "SpecialFolders": [],
+  "Version": "0.0.1.0",
+  "Widgets": [],
+  "Versions": [
+    {
+      "Type": "SolutionMetadata",
+      "Number": 12
+    },
+    {
+      "Type": "ModuleMetadata",
+      "Number": 12
+    },
+    {
+      "Type": "DomainApi",
+      "Number": 3
+    }
+  ]
+}

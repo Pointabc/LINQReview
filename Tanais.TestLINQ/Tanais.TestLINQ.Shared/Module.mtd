@@ -1,0 +1,62 @@
+{
+  "$type": "Sungero.Metadata.ModuleMetadata, Sungero.Metadata",
+  "NameGuid": "bb6c1210-69eb-4579-b841-06d35e570153",
+  "Name": "TestLINQ",
+  "AsyncHandlers": [],
+  "ClientAssemblyName": "Tanais.TestLINQ.Client",
+  "ClientBaseAssemblyName": "Tanais.TestLINQ.ClientBase",
+  "ClientBaseNamespace": "Tanais.TestLINQ.ClientBase",
+  "ClientNamespace": "Tanais.TestLINQ.Client",
+  "Code": "TestLIN",
+  "CompanyCode": "Tanais",
+  "Cover": {
+    "NameGuid": "c0cfd651-d617-4d27-a61e-51a0618096d8",
+    "Actions": [],
+    "Background": null,
+    "Footer": {
+      "NameGuid": "cf29ede8-1ba9-40f1-a368-7cad0560b2fb",
+      "BackgroundPosition": "Stretch"
+    },
+    "Groups": [],
+    "Header": {
+      "NameGuid": "6dd462e1-9c36-4f6c-8b52-4927b6896c4c",
+      "BackgroundPosition": "Stretch"
+    },
+    "RemoteControls": [],
+    "Tabs": []
+  },
+  "Dependencies": [
+    {
+      "Id": "374e9915-0462-4db3-b96d-3d5845de0401",
+      "IsSolutionModule": true,
+      "MaxVersion": "",
+      "MinVersion": ""
+    }
+  ],
+  "Importance": "Medium",
+  "InterfaceAssemblyName": "Sungero.Domain.Interfaces",
+  "InterfaceNamespace": "Tanais.TestLINQ",
+  "IsolatedAssemblyName": "Tanais.TestLINQ.Isolated",
+  "IsolatedNamespace": "Tanais.TestLINQ.Isolated",
+  "IsVisible": false,
+  "PublicStructures": [],
+  "ResourceInterfaceAssemblyName": "Sungero.Domain.Interfaces",
+  "ResourceInterfaceNamespace": "Tanais.TestLINQ",
+  "ServerAssemblyName": "Tanais.TestLINQ.Server",
+  "ServerNamespace": "Tanais.TestLINQ.Server",
+  "SharedAssemblyName": "Tanais.TestLINQ.Shared",
+  "SharedNamespace": "Tanais.TestLINQ.Shared",
+  "SpecialFolders": [],
+  "Version": "0.0.1.0",
+  "Widgets": [],
+  "Versions": [
+    {
+      "Type": "ModuleMetadata",
+      "Number": 12
+    },
+    {
+      "Type": "DomainApi",
+      "Number": 3
+    }
+  ]
+}
