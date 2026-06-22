@@ -59,7 +59,7 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Property_Name" xml:space="preserve">
-    <value>Name</value>
+    <value>Результат метода расширения</value>
   </data>
   <data name="Property_GetCount" xml:space="preserve">
     <value>Получить данные</value>
@@ -72,5 +72,8 @@
   </data>
   <data name="CollectionDisplayName" xml:space="preserve">
     <value>Тесты методов расширений</value>
+  </data>
+  <data name="Property_BankIds" xml:space="preserve">
+    <value>ИД банков</value>
   </data>
 </root>

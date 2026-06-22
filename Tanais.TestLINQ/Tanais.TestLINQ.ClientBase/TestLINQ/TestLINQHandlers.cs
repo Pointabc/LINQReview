@@ -13,12 +13,15 @@ namespace Tanais.TestLINQ
 
     public override void Showing(Sungero.Presentation.FormShowingEventArgs e)
     {
-      _obj.Name = "sdasd".CharCount('s').ToString();
+      _obj.Name = $"[{"sdasds".CharCount('s').ToString()}] ";
       
       var banks = Sungero.Parties.Banks.GetAll();
-      var bankIds = banks.GetEEntityIds<Sungero.Parties.IBank>();
+      var provaider = banks.Provider;
+      var bankIds = banks.GetQEntityIds<Sungero.Parties.IBank>().Where(x => x < 50);
       
       _obj.Name += string.Join(", ", bankIds.ToArray());
+      
+      Functions.TestLINQ.Remote.GetConfigXML();
     }
 
   }
