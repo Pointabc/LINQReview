@@ -64,4 +64,7 @@
   <data name="CollectionDisplayName" xml:space="preserve">
     <value>Тесты методов расширений</value>
   </data>
+  <data name="Property_ConfigYML" xml:space="preserve">
+    <value>config.yml</value>
+  </data>
 </root>

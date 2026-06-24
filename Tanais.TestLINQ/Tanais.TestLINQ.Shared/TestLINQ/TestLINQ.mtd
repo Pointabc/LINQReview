@@ -65,20 +65,12 @@
       "PreviousPropertyGuid": "1dcedc29-5140-4770-ac92-eabc212326a1"
     },
     {
-      "$type": "Sungero.Metadata.StringPropertyMetadata, Sungero.Metadata",
+      "$type": "Sungero.Metadata.TextPropertyMetadata, Sungero.Metadata",
       "NameGuid": "b620a654-222f-4792-b497-aba8f8c8b155",
-      "Name": "GetCount",
-      "Code": "GetCount",
-      "ListDataBinderTypeName": "Sungero.Presentation.CommonDataBinders.StringEditorToStringBinder",
+      "Name": "ConfigYML",
+      "Code": "ConfigYML",
+      "ListDataBinderTypeName": "Sungero.Presentation.CommonDataBinders.StringEditorToTextBinder",
       "PreviousPropertyGuid": "5bfbb8bb-caca-45b0-a20a-cd359cc49708"
-    },
-    {
-      "$type": "Sungero.Metadata.StringPropertyMetadata, Sungero.Metadata",
-      "NameGuid": "94002c3f-8e6e-4a54-b769-10c603c21dc2",
-      "Name": "BankIds",
-      "Code": "BankIds",
-      "ListDataBinderTypeName": "Sungero.Presentation.CommonDataBinders.StringEditorToStringBinder",
-      "PreviousPropertyGuid": "b620a654-222f-4792-b497-aba8f8c8b155"
     }
   ],
   "PublicStructures": [],

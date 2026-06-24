@@ -21,7 +21,7 @@ namespace Tanais.TestLINQ
       
       _obj.Name += string.Join(", ", bankIds.ToArray());
       
-      Functions.TestLINQ.Remote.GetConfigXML();
+      Functions.TestLINQ.Remote.GetConfigXML(_obj);
     }
 
   }

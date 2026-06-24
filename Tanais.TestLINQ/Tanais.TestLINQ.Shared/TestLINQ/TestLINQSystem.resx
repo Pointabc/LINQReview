@@ -61,8 +61,8 @@
   <data name="Property_Name" xml:space="preserve">
     <value>Результат метода расширения</value>
   </data>
-  <data name="Property_GetCount" xml:space="preserve">
-    <value>Получить данные</value>
+  <data name="Property_ConfigYML" xml:space="preserve">
+    <value>config.yml</value>
   </data>
   <data name="DisplayName" xml:space="preserve">
     <value>Тест методов расширений</value>
@@ -72,8 +72,5 @@
   </data>
   <data name="CollectionDisplayName" xml:space="preserve">
     <value>Тесты методов расширений</value>
-  </data>
-  <data name="Property_BankIds" xml:space="preserve">
-    <value>ИД банков</value>
   </data>
 </root>
