@@ -49,6 +49,11 @@
       "NameGuid": "118ea37e-2e91-4c35-8ce0-dafde0694d20",
       "Name": "Extensions",
       "Scope": "Both"
+    },
+    {
+      "NameGuid": "e858a94b-b215-4019-ab8a-c91e57d5342f",
+      "Name": "Test",
+      "Scope": "Both"
     }
   ],
   "PublicStructures": [],
@@ -59,7 +64,7 @@
   "SharedAssemblyName": "Tanais.TestLINQ.Shared",
   "SharedNamespace": "Tanais.TestLINQ.Shared",
   "SpecialFolders": [],
-  "Version": "0.0.1.2",
+  "Version": "0.0.1.4",
   "Widgets": [],
   "Versions": [
     {

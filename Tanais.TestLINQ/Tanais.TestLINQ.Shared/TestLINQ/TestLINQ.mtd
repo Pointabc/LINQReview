@@ -71,6 +71,14 @@
       "Code": "ConfigYML",
       "ListDataBinderTypeName": "Sungero.Presentation.CommonDataBinders.StringEditorToTextBinder",
       "PreviousPropertyGuid": "5bfbb8bb-caca-45b0-a20a-cd359cc49708"
+    },
+    {
+      "$type": "Sungero.Metadata.TextPropertyMetadata, Sungero.Metadata",
+      "NameGuid": "c898066e-cab2-45fb-a133-78b59aca8285",
+      "Name": "ConfigSettings",
+      "Code": "ConfigSettings",
+      "ListDataBinderTypeName": "Sungero.Presentation.CommonDataBinders.StringEditorToTextBinder",
+      "PreviousPropertyGuid": "b620a654-222f-4792-b497-aba8f8c8b155"
     }
   ],
   "PublicStructures": [],
