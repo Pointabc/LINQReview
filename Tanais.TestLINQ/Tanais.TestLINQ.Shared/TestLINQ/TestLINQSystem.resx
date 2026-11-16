@@ -76,7 +76,7 @@
   <data name="Property_ConfigSettings" xml:space="preserve">
     <value>_ConfigSettings.yml</value>
   </data>
-  <data name="Property_Property" xml:space="preserve">
-    <value />
+  <data name="Property_TestPropery3" xml:space="preserve">
+    <value>Тестовое свойство 3</value>
   </data>
 </root>

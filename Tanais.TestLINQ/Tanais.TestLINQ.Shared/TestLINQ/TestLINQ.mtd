@@ -79,6 +79,14 @@
       "Code": "ConfigSettings",
       "ListDataBinderTypeName": "Sungero.Presentation.CommonDataBinders.StringEditorToTextBinder",
       "PreviousPropertyGuid": "b620a654-222f-4792-b497-aba8f8c8b155"
+    },
+    {
+      "$type": "Sungero.Metadata.StringPropertyMetadata, Sungero.Metadata",
+      "NameGuid": "d748eb9f-6138-4060-9972-aa743816c346",
+      "Name": "TestPropery3",
+      "Code": "TestPropery3",
+      "ListDataBinderTypeName": "Sungero.Presentation.CommonDataBinders.StringEditorToStringBinder",
+      "PreviousPropertyGuid": "c898066e-cab2-45fb-a133-78b59aca8285"
     }
   ],
   "PublicStructures": [],
